@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|e:\\mca - i project\\secret gardening_web\\secret_gardening\\secret_gardening\\admin\\product_master_sg.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\admin\\product_master_sg.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\admin\\product_master_sg.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\admin\\product_master_sg.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\admin\\category_master_sg.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\admin\\category_master_sg.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\admin\\category_master_sg.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\admin\\category_master_sg.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\category.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\category.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\userlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\userlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\admin\\signin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\admin\\signin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\admin\\category_master.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\admin\\category_master.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\secret gardening.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\secret gardening.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\secret gardening.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\secret gardening.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\admin\\adminmaster_sg.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\admin\\adminmaster_sg.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\product_detail.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\product_detail.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\product_detail.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\product_detail.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\userlogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\userlogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\secret_gardening\\blog.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{84D2B720-7492-4F14-A3EC-C5B3A34B9719}|E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening|solutionrelative:secret_gardening\\blog.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "cart.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\cart.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\cart.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\cart.aspx",
+              "RelativeToolTip": "Secret_Gardening\\cart.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-27T06:20:54.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "cart.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\cart.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\cart.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\cart.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\cart.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAACbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T06:21:55.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category_Master_SG.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Category_Master_SG.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\ADMIN\\Category_Master_SG.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Category_Master_SG.aspx",
+              "RelativeToolTip": "Secret_Gardening\\ADMIN\\Category_Master_SG.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-30T08:07:41.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category_Master_SG.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Category_Master_SG.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\ADMIN\\Category_Master_SG.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Category_Master_SG.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\ADMIN\\Category_Master_SG.aspx.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T08:09:49.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product_Master_SG.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Product_Master_SG.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\ADMIN\\Product_Master_SG.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Product_Master_SG.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\ADMIN\\Product_Master_SG.aspx.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAYwCoAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T07:27:09.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product_Master_SG.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Product_Master_SG.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\ADMIN\\Product_Master_SG.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Product_Master_SG.aspx",
+              "RelativeToolTip": "Secret_Gardening\\ADMIN\\Product_Master_SG.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-21T10:50:26.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Secret Gardening.master",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\Secret Gardening.master",
+              "RelativeDocumentMoniker": "Secret_Gardening\\Secret Gardening.master",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\Secret Gardening.master",
+              "RelativeToolTip": "Secret_Gardening\\Secret Gardening.master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-30T07:56:53.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "checkout.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\checkout.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\checkout.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\checkout.aspx",
+              "RelativeToolTip": "Secret_Gardening\\checkout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-31T17:11:47.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "checkout.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\checkout.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\checkout.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\checkout.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\checkout.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAACbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T17:13:16.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "shop.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\shop.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\shop.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\shop.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\shop.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAACbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T17:20:28.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "category.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\category.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\category.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\category.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\category.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAACbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T17:20:55.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "signin.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\signin.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\ADMIN\\signin.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\signin.aspx",
+              "RelativeToolTip": "Secret_Gardening\\ADMIN\\signin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-31T17:05:59.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "shop.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\shop.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\shop.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\shop.aspx",
+              "RelativeToolTip": "Secret_Gardening\\shop.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-24T05:50:47.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Category_Master.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Category_Master.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\ADMIN\\Category_Master.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\Category_Master.aspx",
+              "RelativeToolTip": "Secret_Gardening\\ADMIN\\Category_Master.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-30T08:07:44.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "index.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\index.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\index.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\index.aspx",
+              "RelativeToolTip": "Secret_Gardening\\index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-30T07:55:34.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "userLogin.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\userLogin.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\userLogin.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\userLogin.aspx",
+              "RelativeToolTip": "Secret_Gardening\\userLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-21T06:26:59.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\index.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\index.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\index.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\index.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T08:18:51.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Secret Gardening.master.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\Secret Gardening.master.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\Secret Gardening.master.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\Secret Gardening.master.cs",
+              "RelativeToolTip": "Secret_Gardening\\Secret Gardening.master.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T08:14:31.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminMaster_SG.master",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\AdminMaster_SG.master",
+              "RelativeDocumentMoniker": "Secret_Gardening\\ADMIN\\AdminMaster_SG.master",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\ADMIN\\AdminMaster_SG.master",
+              "RelativeToolTip": "Secret_Gardening\\ADMIN\\AdminMaster_SG.master",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-25T10:18:14.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "product_detail.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\product_detail.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\product_detail.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\product_detail.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\product_detail.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T07:21:43.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "product_detail.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\product_detail.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\product_detail.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\product_detail.aspx",
+              "RelativeToolTip": "Secret_Gardening\\product_detail.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-24T07:11:58.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "blog.aspx",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\blog.aspx",
+              "RelativeDocumentMoniker": "Secret_Gardening\\blog.aspx",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\blog.aspx",
+              "RelativeToolTip": "Secret_Gardening\\blog.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-24T05:51:50.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "userLogin.aspx.cs",
+              "DocumentMoniker": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\userLogin.aspx.cs",
+              "RelativeDocumentMoniker": "Secret_Gardening\\userLogin.aspx.cs",
+              "ToolTip": "E:\\MCA - I Project\\Secret Gardening_web\\Secret_Gardening\\Secret_Gardening\\userLogin.aspx.cs",
+              "RelativeToolTip": "Secret_Gardening\\userLogin.aspx.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAACgAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-21T06:27:03.572Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

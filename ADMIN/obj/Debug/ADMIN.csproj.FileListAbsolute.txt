@@ -1,0 +1,5 @@
+c:\users\acer\documents\visual studio 2012\Projects\ADMIN\ADMIN\bin\ADMIN.dll
+c:\users\acer\documents\visual studio 2012\Projects\ADMIN\ADMIN\bin\ADMIN.pdb
+c:\users\acer\documents\visual studio 2012\Projects\ADMIN\ADMIN\obj\Debug\ADMIN.csprojResolveAssemblyReference.cache
+c:\users\acer\documents\visual studio 2012\Projects\ADMIN\ADMIN\obj\Debug\ADMIN.dll
+c:\users\acer\documents\visual studio 2012\Projects\ADMIN\ADMIN\obj\Debug\ADMIN.pdb
